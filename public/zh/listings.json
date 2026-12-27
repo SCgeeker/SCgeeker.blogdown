@@ -29,14 +29,6 @@
     ]
   },
   {
-    "listing": "/openstat/index.html",
-    "items": [
-      "/openstat/unit00/index.html",
-      "/openstat/unit10/index.html",
-      "/openstat/unit09/index.html"
-    ]
-  },
-  {
     "listing": "/post/index.html",
     "items": [
       "/post/evidentce-small-sample/index.html",

@@ -135,5 +135,6 @@
 /publication/page/* /publication/ 301
 /zh/publication/page/* /zh/publication/ 301
 /zh/openstat/page/* /zh/openstat/ 301
+/zh/openstat/* /zh/project/basic-statistics-osf/ 302
 /mdtext/* /zh/post/ 301
 /zh/mdtext/* /zh/post/ 301
