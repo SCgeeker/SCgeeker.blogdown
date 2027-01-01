@@ -10,7 +10,43 @@
 <atom:link href="https://scchen.com/zh/post/index.xml" rel="self" type="application/rss+xml"/>
 <description>陳紹慶 — 慈濟大學認知心理學長工</description>
 <generator>quarto-1.10.19</generator>
-<lastBuildDate>Fri, 04 Jun 2021 16:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 16:00:00 GMT</lastBuildDate>
+<item>
+  <title>統計模型是科學理論的本體嗎？</title>
+  <link>https://scchen.com/zh/post/loop-series-00-pilot/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>2026 下半年我利用研究與教學之外的時間，研讀 <a href="https://avehtari.github.io/Bayesian-Workflow/">Bayesian workflow</a> 以及演練其中的範例。研讀時我發覺自己對貝氏統計的認識還不到位，即使有代理 AI 協助，我自認還未能掌握 Bayesian workflow 一半的原理解說與流程示範。我想到開始使用代理 AI 後，很久沒再復習有關 Paul Meehl 的<a href="../why_psychology_failed/">閱讀筆記</a>，我只記得他把理論到資料分析寫成好幾條邏輯推論鏈。同時我也注意到生成式 AI 在推導數學公式的能力，因緣際會認識 <a href="https://lean-lang.org/">Lean</a> 這套程式語言，能將演繹寫成機器可判讀的語法，幫助人類檢查主張的結論是不是能由一開始的前提推導得出。Meehl 和他引用的科學哲學家會使用邏輯符號演繹主張，過去要從他們的著作領悟統計推論的底層思維，有相當高的門檻。多數非數學科班出身的研究者，數學知識通常是有限的，但是代理 AI 能協助我們閱讀用符號邏輯演繹主張的論文，看懂作者的推論過程。像是研讀 Bayesian workflow 時，我常卡住的地方是理論的數學模型如何對應到分析資料的統計模型。</p>
+<p>在許多研究裡親身實踐預先註冊（preregistration），我已能察覺，實踐過的朋友多半會注意自己的統計模型有沒有誤用，做出的推論有沒有考慮模型的限制。另一方面，沒有嘗試預先註冊，但因為各種內外在動機而需要使用統計的人士，通常不會先想自己的資料要不要用統計模型、要的話該用哪一種，而是希望某位名師的四度空間袋裡有套工具，按幾個鍵就有解答。結果，自己的資料是只要畫幾個圖表就能解釋清楚，還是要算 p 值才能說話，連已經在唸研究所的學生都要上網求人教。很不幸地，不論是我每天見面的人，還是在 Threads 海巡遇到的人，多數是後者。2026 年，我更發覺某些工具已經發展出跨越地域的拜物信仰。這是我想開始寫連載的主要原因之一：這十幾年來，我沒有好好向身處的社群推廣「認識統計模型」，這是我一直沒有認真處理的功課。</p>
+<p>開始實踐預先註冊時，我嘗試從許多討論建構理論及檢驗理論品質的文獻，找尋能讓統計模型真正用於檢驗理論的方法，更不斷思考更根本的課題：統計模型是科學理論的本體嗎？Paul Meehl 於 1990 年發表的 Appraising and Amending Theories，以形式邏輯清楚區分科學理論與統計假設，並說明理論要加上哪些輔助條件，才能蘊涵（entailment）可做預測的假設。規劃幾次預先註冊研究後，我了解設定可用統計模型檢驗的假設命題，不必然需要成分齊全的理論。然而，隨著研究問題對理論品質的要求持續提高，統計模型要如何對齊理論成分？這個問題讓我開始研讀 <a href="https://avehtari.github.io/Bayesian-Workflow/">Bayesian workflow</a>。學到現在，我體會到要先將理論形式化，才能檢視每個成分存在的合理性，並設計最適合檢驗這些成分的工具。這樣的想法引導我嘗試把正在思考的理論轉換為數學模型，或者說，揭開理論底層的數學模型。因此，我開啟了這項連載計畫，也藉此維持自我學習的動力。</p>
+<p>接下來我將連載10篇網文，預定主題如下：</p>
+<ol type="1">
+<li>為何實驗越精確，理論越容易過關？</li>
+<li>做出預測要先分清楚五個前提</li>
+<li>為何一套理論能做多種預測</li>
+<li>為何做預測不能包容所有結果？</li>
+<li>替理論品質打分數，為什麼如此困難？</li>
+<li>預測落空時，要怎麼幫理論除錯？</li>
+<li>預測命中時，真的是理論有用嗎？</li>
+<li>理論出錯應該要修改，還是該放生？</li>
+<li>機器說推導正確，是什麼意思？</li>
+<li>打磨好理論的六個步驟</li>
+</ol>
+<p>各篇全文將放在我的個人網站以及Substack，上線時會透過臉書、Threads等社群平台發佈內容簡介，歡迎透過各平台與我互動指教。</p>
+<p>本文由作者執筆，Claude 協助查證與文句修改。最後修訂：2027年1月1日。</p>
+
+
+
+ ]]></description>
+  <category>書報筆記</category>
+  <category>整合科學</category>
+  <guid>https://scchen.com/zh/post/loop-series-00-pilot/</guid>
+  <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+</item>
 <item>
   <title>教學習作：如何運用模擬研究解析小樣本研究的證據力</title>
   <dc:creator>陳紹慶 </dc:creator>
@@ -2221,36 +2257,36 @@ Fili的課程教學進度如以下取自簡報中的流程圖：
 </section>
 <section id="paul-meehl其人" class="level2">
 <h2 class="anchored" data-anchor-id="paul-meehl其人">Paul Meehl其人</h2>
-<p>Paul Meehl最為人所知的貢獻是與同事Lee Cronbach（正是提出Cronbach’s α的心理學者），一起提出建構效度的觀念，以及操作方法：法則關聯(Nomological network)(Cronbach and Meehl 1955)。在<strong>哲學心理學</strong> 的第5講，Paul Meehl親自說明建構效度來自科學哲學家Karl Popper的否證論形式邏輯推演。他的學術生涯持續進行的工作是把Popper的否證論，與其高徒Lakatos主張科學家研究應該保持的 <em>其他條件不變</em>(ceteris paribus)，轉化為心理科學研究能實際運用的準則與操作方案。<strong>哲學心理學</strong> 的第六講至第八講，Paul Meehl詳細解說Why Summaries of Research on Psychological Theories are Often Uninterpretable這篇論文的重要主張，留下他對當時多數心理學理論與研究結果經不起考驗的觀察與想法，以及他向未來的學者們提出的對策。</p>
+<p>Paul Meehl最為人所知的貢獻是與同事Lee Cronbach（正是提出Cronbach’s α的心理學者），一起提出建構效度的觀念，以及操作方法：法則關聯(Nomological network)(Cronbach and Meehl 1955)。在<strong>哲學心理學</strong> 的第5講，Paul Meehl親自說明建構效度來自科學哲學家Karl Popper的否證論形式邏輯推演。他的學術生涯持續進行的工作是把Popper的否證論，與Lakatos討論過的 <em>其他條件不變</em>(ceteris paribus)，轉化為心理科學研究能實際運用的準則與操作方案。<strong>哲學心理學</strong> 的第六講至第八講，Paul Meehl詳細解說Why Summaries of Research on Psychological Theories are Often Uninterpretable這篇論文的重要主張，留下他對當時多數心理學理論與研究結果經不起考驗的觀察與想法，以及他向未來的學者們提出的對策。</p>
 </section>
 <section id="不牢靠理論的三大特徵" class="level2">
 <h2 class="anchored" data-anchor-id="不牢靠理論的三大特徵">不牢靠理論的三大特徵</h2>
-<p>跨越1950至1980年代，Paul Meehl見識許多曾發表於期刊的新穎理論，因為研究結果無法被其他學者重現，幾年之後乏人問津的案例。他歸納經不牢靠的心理科學理論有三種特徵，第一是理論的命題通常不可計量，第二是理論的初期證據主要是相關性資料，第三是理論的成立標準不是可預測的參數。命題不可計量的理論只有提示研究的方向，沒有列舉能確證與否證理論命題的基本條件。以否證論的形式來說，這種理論不具備科學意義。理論命題能不能計量，是判斷理論好壞的基本條件。 第二種與第三種特徵反映在科學社群實際的研究作為與態度，依賴相關性資料是因為關心的變項無法隨機，或者研究者認為必須接受未知誤差的存在；第三種是逕取某項非零的顯著測量結果，當做理論成立的證據。有三種特徵的研究報告所呈現的效果經常是數值龐大(sizeable)，正負不一致(opposed)，變異範圍廣(variable)，與真實效果無法估計(unknown)等特色。我為了方便理解，姑且借用棒球術語，稱呼這類研究報告叫<strong>四壞球</strong>(base on balls)。在棒球比賽裡，投手投出四壞球，打者就立刻保送上一壘。好比未被嚴謹檢驗的研究結果，因為從規劃實驗到論文評審的一系列粗糙操作，而成功發表。Paul Meehl指出因<strong>四壞球</strong> 成功發表的研究結果，不是好理論的劣質證據，就是粉飾差勁理論的神奇結果。</p>
+<p>跨越1950至1980年代，Paul Meehl見識許多曾發表於期刊的新穎理論，因為累積的研究結果曖昧不明，研究者陸續添補特設假設，最後失去興趣而乏人問津的案例。他討論的研究有三種特徵，第一是理論屬於臨床、諮商、人格與社會心理學等「軟」領域，第二是使用相關性資料，第三是以拒絕虛無假設當做理論成立的證據。第三種特徵是關鍵，理論如果只能預測兩組有差異或兩個變項有相關，就很難從結果看出理論的好壞。 第二種與第三種特徵反映在科學社群實際的研究作為與態度，依賴相關性資料是因為關心的變項無法隨機，或者研究者認為必須接受未知誤差的存在；第三種是逕取某項非零的顯著測量結果，當做理論成立的證據。有三種特徵的研究會受到十種混淆因素影響，這些因素的影響相當可觀(sizeable)，有些拖累好理論，有些粉飾壞理論(opposed)，大小隨研究而變(variable)，而且無從得知各自的影響有多大(unknown)。我為了方便理解，姑且借用棒球術語，稱呼這類研究報告叫<strong>四壞球</strong>(base on balls)。在棒球比賽裡，投手投出四壞球，打者就立刻保送上一壘。好比未被嚴謹檢驗的研究結果，因為從規劃實驗到論文評審的一系列粗糙操作，而成功發表。Paul Meehl指出因<strong>四壞球</strong> 成功發表的研究結果，不是好理論的劣質證據，就是粉飾差勁理論的神奇結果。</p>
 </section>
 <section id="理論-事實邏輯鏈" class="level2">
 <h2 class="anchored" data-anchor-id="理論-事實邏輯鏈">理論-事實邏輯鏈</h2>
 <p>Paul Meehl歸納出十種導致<strong>四壞球</strong> 的因素。為了描述十種因素的面貌與影響研究結果的模式，他使用Karl Popper持續改良的否證論形式邏輯，定義有意義的科學理論與有效研究結果的必要成份：</p>
 <p><img src="https://latex.codecogs.com/png.latex?T%20%5Ccdot%20A_1%5Ccdot%20A_2%20%5Ccdot%20C_p%20%5Ccdot%20C_n%20%5Crightarrow%20(%20O_1%20%5Csupset%20O_2)"></p>
-<p>從左至右，每項成份代表<img src="https://latex.codecogs.com/png.latex?T">：核心理論命題；<img src="https://latex.codecogs.com/png.latex?A_1">,<img src="https://latex.codecogs.com/png.latex?A_2">：輔助理論命題，是核心理論命題的衍伸，命題數量不等，分別指涉有關的心理因素、測量條件等；<img src="https://latex.codecogs.com/png.latex?C_p">： <em>其他條件不變</em>(ceteris paribus)，也就是現在多數研究方法教科書稱呼的控制變項；<img src="https://latex.codecogs.com/png.latex?C_n">：研究操作條件，也就是獨變項；<img src="https://latex.codecogs.com/png.latex?O_1">與<img src="https://latex.codecogs.com/png.latex?O_2">：確證與否證核心理論命題的觀察結果，也就是依變項最可能呈現的兩種狀況。在缺乏核心理論命題的情況，Popper認為<img src="https://latex.codecogs.com/png.latex?O_1">與<img src="https://latex.codecogs.com/png.latex?O_2">的條件機率<img src="https://latex.codecogs.com/png.latex?P(O_1%7CO_2)">的設定應該越小，表示越不可能發生，Karl Popper以此說明好的科學理論是朝<strong>逼近真實</strong>(verisimilitude, truthlikeness)發展。從Paul Meehl的論文與授課，我發覺他一生追求將此概念化為可實際測量的方法，因此對<strong>機率與統計</strong> 下了很深的功夫，不過我還未讀過其他論文，不清楚完成度有多少。而1990的論文裡，他明確表示<strong>四壞球</strong> 研究通常是<img src="https://latex.codecogs.com/png.latex?P(O_1%7CO_2)">被高估，不管理論好壞，都有可能發生。</p>
+<p>從左至右，每項成份代表<img src="https://latex.codecogs.com/png.latex?T">：核心理論命題；<img src="https://latex.codecogs.com/png.latex?A_1">,<img src="https://latex.codecogs.com/png.latex?A_2">：輔助理論命題，是核心理論命題的衍伸，命題數量不等，分別指涉有關的心理因素、測量條件等；<img src="https://latex.codecogs.com/png.latex?C_p">： <em>其他條件不變</em>(ceteris paribus)，也就是假定沒有控制的因素，不會在部分受試者身上造成與理論預測方向相反的系統性影響；<img src="https://latex.codecogs.com/png.latex?C_n">：研究操作條件，也就是獨變項；<img src="https://latex.codecogs.com/png.latex?O_1">與<img src="https://latex.codecogs.com/png.latex?O_2">：兩項觀察陳述。從左側所有前提推導出來的預測是<img src="https://latex.codecogs.com/png.latex?O_1%20%5Csupset%20O_2">，也就是「如果觀察到<img src="https://latex.codecogs.com/png.latex?O_1">，就會觀察到<img src="https://latex.codecogs.com/png.latex?O_2">」。觀察到<img src="https://latex.codecogs.com/png.latex?O_1">卻沒有觀察到<img src="https://latex.codecogs.com/png.latex?O_2">，表示左側的前提至少有一項不成立。在缺乏核心理論命題的情況，觀察到<img src="https://latex.codecogs.com/png.latex?O_1">之後又觀察到<img src="https://latex.codecogs.com/png.latex?O_2">的機率<img src="https://latex.codecogs.com/png.latex?P(O_2%7CO_1)">應該很小，這樣理論做出的預測才有風險，預測成功才有份量。Popper與Meehl另外用<strong>逼近真實</strong>(verisimilitude, truthlikeness)，描述理論接近真相的程度。從Paul Meehl的論文與授課，我發覺他一生追求將此概念化為可實際測量的方法，因此對<strong>機率與統計</strong> 下了很深的功夫，不過我還未讀過其他論文，不清楚完成度有多少。而1990的論文裡，他舉例估算，即使理論完全不對，隨意配對的預測也有大約三分之一的機會得到顯著結果，遠高於一般人以為的.05。</p>
 </section>
-<section id="讓理論劣化的五大病因" class="level2">
-<h2 class="anchored" data-anchor-id="讓理論劣化的五大病因">讓理論劣化的五大病因</h2>
+<section id="拖累好理論的五大病因" class="level2">
+<h2 class="anchored" data-anchor-id="拖累好理論的五大病因">拖累好理論的五大病因</h2>
 <ol type="1">
-<li><p>脆弱的邏輯鏈(Loose derivation chain)：邏輯鏈的每個成份都有一個對應的機率，表示研究結果支持理論的成功率，與實驗條件有效的機率。如果每個成份都有0.8的成功機率，那麼獲得支持結論的正面結果，至少有<img src="https://latex.codecogs.com/png.latex?0.8%5E5">，也就是0.33。<strong>四壞球</strong> 研究通常沒有認真預估每一個成份的成功機率，導致高估發現正面結果的機率。</p></li>
-<li><p>不良輔助理論命題(Problematic auxiliary theories)：輔助理論因應測量器材等實際研究條件而設定。核心理論命題未完成或太過模糊，會運用輔助理論命題預測結果，容易造成研究者過度依賴工具。Paul Meehl以他親身經歷的<strong>心理測驗狂潮</strong> 描述過度依賴工具造成的亂象，今天使用測量人類神經活動的儀器，研究人類行為與認知，也是如出一轍。</p></li>
-<li><p>不良控制條件(Problematic ceteris paribus clause)：今天的研究者了解如果研究的效應牽涉參與者的個別差異，都會列舉任何可測得的個別差異因素，以相關分析確定與要測量的效應無關。不過依然有不良的實際案例，就是Dana Carney與Amy Cuddy於2010年合作發表的權力資勢效應研究(Carney, Cuddy, and Yap 2010)，現在已知這次研究紀錄的性別差異與權力資勢效應有高度相關(Coyne 2017)。</p></li>
-<li><p>實驗者偏誤(Experimenter error and bias)：Paul Meehl所指是研究者在過程中並非蓄意造假的操作失誤，無論是1990或今天，大多是指經驗不足的助理或學生造成的錯誤。隨著開放資料的意識抬頭，現在更值得注意的實驗者偏誤，應該是待澄清的研究操作(Questionable Research Practices)(John, Loewenstein, and Prelec 2012, Wicherts et al.&nbsp;(2016))。</p></li>
-<li><p>不適當的考驗力分析(Inadequate statistical power)：在Paul Meehl的著述裡，緊扣實際的科學研究過度高估<img src="https://latex.codecogs.com/png.latex?P(O_1%7CO_2)">。在Paul Meehl之後，許多研究指出從低考驗力條件產生的研究結果，偽陽率(false positive rate)越高(Ioannidis 2005, Simmons, Nelson, and Simonsohn (2011))。</p></li>
+<li><p>脆弱的邏輯鏈(Loose derivation chain)：從理論推導到預測的過程，經常依賴沒有說出來的前提，例如常識、直覺或臨床經驗。前提沒有說清楚，預測落空時就無法斷定是理論錯了。即使每一項前提都明說，假設五項前提彼此獨立，而且各有0.8的機率成立，全部成立的機率也只有<img src="https://latex.codecogs.com/png.latex?0.8%5E5">，也就是0.33。</p></li>
+<li><p>不良輔助理論命題(Problematic auxiliary theories)：輔助理論因應測量器材等實際研究條件而設定。Paul Meehl指出，輔助理論經常與核心理論同樣可疑，所以預測落空時，無法確定是哪一個出錯。研究者過度依賴工具，更容易忽略這個問題。Paul Meehl以他親身經歷的<strong>心理測驗狂潮</strong> 描述過度依賴工具造成的亂象，今天使用測量人類神經活動的儀器，研究人類行為與認知，也是如出一轍。</p></li>
+<li><p>其他條件未必不變(Problematic ceteris paribus clause)：沒有控制的個別差異，可能在部分參與者身上產生與理論預測相反的影響。今天的研究者了解如果研究的效應牽涉參與者的個別差異，都會列舉任何可測得的個別差異因素，以相關分析確定與要測量的效應無關。不過依然有不良的實際案例，就是Dana Carney與Amy Cuddy於2010年合作發表的權力資勢效應研究(Carney, Cuddy, and Yap 2010)，現在已知這次研究紀錄的性別差異與權力資勢效應有高度相關(Coyne 2017)。</p></li>
+<li><p>實驗者偏誤(Experimenter error and bias)：Paul Meehl所指是研究者在過程中並非蓄意造假的操作失誤，無論是1990或今天，大多是指經驗不足的助理或學生造成的錯誤。隨著開放資料的意識抬頭，現在更值得注意的實驗者偏誤，應該是待澄清的研究操作(Questionable Research Practices)(John, Loewenstein, and Prelec 2012, Simmons, Nelson, and Simonsohn (2011), Wicherts et al.&nbsp;(2016))。</p></li>
+<li><p>考驗力不足(Inadequate statistical power)：Paul Meehl指出，考驗力不足時，即使理論正確，研究也經常得不到顯著結果，而不顯著的結果通常會被當成理論的反證。在Paul Meehl之後，Ioannidis (2005)進一步指出，低考驗力也會讓顯著結果裡的錯誤發現比例升高。</p></li>
 </ol>
 </section>
 <section id="粉飾壞理論的五種手法" class="level2">
 <h2 class="anchored" data-anchor-id="粉飾壞理論的五種手法">粉飾壞理論的五種手法</h2>
 <ol start="6" type="1">
-<li><p>不明高相關因素(Crud factor)：Paul Meehl所指是任何隨機抽樣或隨機分派都無法化解的高相關因素，這些因素會降低獲得顯著結果的門檻，提高偽陽率，在一次收集大量資料的教育調查研究經常看見。如Paul Meehl自己舉了1955年與同事一起進行的大規模高中生家庭環境調查，列舉的105個變項裡有101個彼此之間有顯著相關。如果拿這批資料再做進一步調查，很難排除這項變項的關聯性。對照2016年發生的fMRI再現危機(Neuroskeptic 2016)，很重要的原因是分析軟體的設計者低估這類因素造成的偏誤。這顯現如果研究者不保持洞察，大數據是包裝低品質研究的最佳手段。</p></li>
-<li><p>前置研究(Pilot study)：許多研究者在正式實驗開始前都會做幾次前置研究，除了測試能否用預期的方法測得關注的效應，也調整操作與控制條件。Paul Meehl認為一次前置研究應看成一次獨立的研究紀錄，而非試誤性測試(trial-error)。即使不如正式實驗的結果明顯，也應該公開讓同行研究者了解，否則只是刻意遮掩。</p></li>
+<li><p>不明高相關因素(Crud factor)：Paul Meehl所指是在社會科學裡，每件事物都或多或少與其他事物相關。這些相關真實存在，也不是取樣誤差造成的。只要樣本夠大，與理論無關的變項之間也會出現顯著結果，在一次收集大量資料的教育調查研究經常看見。如Paul Meehl自己舉了1966年明尼蘇達大學對57,000名高中生進行的問卷調查，他與同事David Lykken將15個變項兩兩交叉成105個列聯表，結果全部達到顯著，其中101個的p值小於<img src="https://latex.codecogs.com/png.latex?10%5E%7B-6%7D">。如果拿這批資料再做進一步調查，很難排除這項變項的關聯性。這顯現如果研究者不保持洞察，大數據是包裝低品質研究的最佳手段。</p></li>
+<li><p>前置研究(Pilot study)：許多研究者在正式實驗開始前都會做幾次前置研究，除了測試能否用預期的方法測得關注的效應，也調整操作與控制條件。Paul Meehl認為一次前置研究應看成一次獨立的研究紀錄，而非試誤性測試(trial-error)。即使不如正式實驗的結果明顯，也應該公開讓同行研究者了解，否則不利於理論的證據就會在無人察覺的情況下消失。</p></li>
 <li><p>投稿偏誤(Submission bias)：今天的研究者更熟悉另一個同義詞<strong>抽屜效應</strong>(file drawer effect)，不顯著的研究結果因此很難現世，讓許多其實無法重現的研究，得到過高的關注。近年最經典的案例是elderly priming(Bargh, Chen, and Burrows 1996)。</p></li>
 <li><p>出版偏誤(Publication bias)：許多有興趣看這篇的讀者應該很熟悉這項手法。歡迎還不清楚的朋友看一下Daniël Lakens的<strong>提昇你的統計推論功力</strong>(Lakens 2016)最後一週課程，第二段視頻與相關文獻介紹。</p></li>
-<li><p>不充分的效度資訊(Detached validation claim for psychometric instruments)：根據古典測驗理論設計的各式測驗，普遍存在高信度低效度的特性。Paul Meehl注意到有些測驗研究過度強調信度，效度的資訊則相對不充分。如果讀者不仔細探討，就會把高估實際的效度。這在依賴工具的研究裡，特別容易成為粉飾研究結果的手法。</p></li>
+<li><p>不充分的效度資訊(Detached validation claim for psychometric instruments)：根據古典測驗理論設計的各式測驗，普遍存在高信度低效度的特性。Paul Meehl注意到許多研究先引用.40到.50左右的效度係數，接著就把測驗當成「有效」，之後不再提起這個數字。如果讀者不回頭檢視，就會高估實際的效度。這項因素可能讓壞理論看起來好，也可能拖累好理論。這在依賴工具的研究裡，特別容易成為粉飾研究結果的手法。</p></li>
 </ol>
 </section>
 <section id="paul-meehl主張的對策" class="level2">
@@ -2275,6 +2311,7 @@ Fili的課程教學進度如以下取自簡報中的流程圖：
 <li>博士生應接受紮實的數學教育，了解分析方法的數學基礎，才能正確使用。</li>
 </ul>
 <p><em>2011年之後，歐美大學出現許多決心念心理學博士班的新人以改善科學方法為職志，值得觀察。亞洲還未感受到這樣的新氣象</em></p>
+<p><em>更正說明（2027年1月1日）：本文原刊於2017年12月30日。我重新對照Meehl (1990)原文，更正了研究特徵、推導鏈各項前提與條件機率的說明，改寫十項因素中七項的解說與一節標題，並刪除fMRI的類比。</em></p>
 <section id="參考文獻" class="level3">
 <h3 class="anchored" data-anchor-id="參考文獻">參考文獻</h3>
 <p>Bargh, John A., Mark Chen, and Lara Burrows. 1996. “Automaticity of Social Behavior: Direct Effects of Trait Construct and Stereotype Activation on Action.” <em>Journal of Personality and Social Psychology</em> 71 (2): 230–44. doi:<a href="https://doi.org/10.1037/0022-3514.71.2.230">10.1037/0022-3514.71.2.230</a>.</p>
@@ -2286,7 +2323,6 @@ Fili的課程教學進度如以下取自簡報中的流程圖：
 <p>John, Leslie K., George Loewenstein, and Drazen Prelec. 2012. “Measuring the Prevalence of Questionable Research Practices with Incentives for Truth Telling.” <em>Psychological Science</em> 23 (5): 524–32. doi:<a href="https://doi.org/10.1177/0956797611430953">10.1177/0956797611430953</a>.</p>
 <p>Lakens, Daniël. 2016. “Improving Your Statistical Inferences.” <em>Coursera</em>. <a href="https://www.coursera.org/learn/statistical-inferences" class="uri">https://www.coursera.org/learn/statistical-inferences</a>.</p>
 <p>Meehl, Paul E. 1990. “Why Summaries of Research on Psychological Theories Are Often Uninterpretable.” <em>Psychological Reports</em> 66 (1): 195–244. doi:<a href="https://doi.org/10.2466/pr0.1990.66.1.195">10.2466/pr0.1990.66.1.195</a>.</p>
-<p>Neuroskeptic. 2016. “False-Positive fMRI Hits the Mainstream.” <em>Neuroskeptic</em>. <a href="http://blogs.discovermagazine.com/neuroskeptic/2016/07/07/false-positive-fmri-mainstream/" class="uri">http://blogs.discovermagazine.com/neuroskeptic/2016/07/07/false-positive-fmri-mainstream/</a>.</p>
 <p>Simmons, Joseph P., Leif D. Nelson, and Uri Simonsohn. 2011. “False-Positive Psychology Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant.” <em>Psychological Science</em> 22 (11): 1359–66. doi:<a href="https://doi.org/10.1177/0956797611417632">10.1177/0956797611417632</a>.</p>
 <p>Wicherts, Jelte M., Coosje L. S. Veldkamp, Hilde E. M. Augusteijn, Marjan Bakker, Robbie C. M. Van Aert, and Marcel Van Assen. 2016. “Degrees of Freedom in Planning, Running, Analyzing, and Reporting Psychological Studies: A Checklist to Avoid P-Hacking.” <em>Frontiers in Psychology</em> 7. doi:<a href="https://doi.org/10.3389/fpsyg.2016.01832">10.3389/fpsyg.2016.01832</a>.</p>
 <p>Yonce, Leslie J. 2017. “Philosophical Psychology 1989 Paul Meehl.” University of Minnesota. <a href="http://meehl.umn.edu/recordings/philosophical-psychology-1989" class="uri">http://meehl.umn.edu/recordings/philosophical-psychology-1989</a>.</p>
